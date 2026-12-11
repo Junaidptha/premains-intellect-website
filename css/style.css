@@ -3616,3 +3616,50 @@ a[href^="mailto:"] {
   display: grid;
   grid-template-columns: 1fr 1fr;
 }
+
+/* Alumni feedback cards (our-team page) */
+.alumni-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  margin: 0;
+  padding: var(--space-6);
+}
+
+.alumni-card__quote {
+  position: relative;
+  margin: 0;
+  padding-top: var(--space-6);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--color-text-main);
+}
+
+.alumni-card__quote::before {
+  content: "\201C";
+  position: absolute;
+  top: -6px;
+  left: 0;
+  font-family: Georgia, serif;
+  font-size: 3.2rem;
+  line-height: 1;
+  color: var(--color-accent);
+}
+
+.alumni-card__who {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: auto;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.alumni-card__who strong {
+  color: var(--color-primary);
+}
+
+.alumni-card__who span {
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+}
